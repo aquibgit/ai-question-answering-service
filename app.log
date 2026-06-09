@@ -1,0 +1,14 @@
+2026-06-09 21:35:29,099 - INFO - Question received: What is FASTapi
+2026-06-09 21:35:29,170 - INFO - Retrieved 3 documents
+2026-06-09 21:35:32,741 - INFO - Answer generated successfully
+2026-06-09 21:38:31,396 - INFO - Adding document: FastAPI is a modern high-performance Python web fr
+2026-06-09 21:38:31,425 - INFO - Document stored successfully
+2026-06-09 21:38:42,470 - INFO - Adding document: Django is a high-level Python web framework that f
+2026-06-09 21:38:42,492 - INFO - Document stored successfully
+2026-06-09 21:38:54,322 - INFO - Adding document: Machine learning is a branch of artificial intelli
+2026-06-09 21:38:54,341 - INFO - Document stored successfully
+2026-06-09 21:39:02,734 - INFO - Adding document: PostgreSQL is an open-source relational database m
+2026-06-09 21:39:02,772 - INFO - Document stored successfully
+2026-06-09 21:42:06,042 - INFO - Question received: What is FASTapi
+2026-06-09 21:42:06,120 - INFO - Retrieved 3 documents
+2026-06-09 21:42:10,009 - INFO - Answer generated successfully
